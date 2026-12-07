@@ -9,8 +9,8 @@ GitHub Pages from `main`.
 
 All three URLs are the ones filed in App Store Connect. The source of truth for the text is the app repository:
 `docs/privacy-policy.md`, `metadata/support.md` and `metadata/en-AU/description.txt`; edit there first, then bring
-the change across. Once the listing is live, replace the "Coming to the App Store" span in `index.html` with the
-store link.
+the change across. `index.html` links the App Store listing (id 6815091779, campaign token `little-cue-site`), and
+every page carries the Smart App Banner.
 
 `assets/` holds the icon, the social card and two captioned screenshots, resized from the app repository's
 `build/store-screenshots/6.9/` (made by `tools/CaptionScreenshots.py`).
